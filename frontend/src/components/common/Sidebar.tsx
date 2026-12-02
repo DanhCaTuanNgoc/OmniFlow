@@ -37,7 +37,7 @@ export function Sidebar() {
           className="flex items-center gap-2.5 rounded-md hover:opacity-90 transition-opacity"
         >
           <Image
-            src="/assets/logo/omniflow-outline.png"
+            src="/assets/logo/omniflow-workspace.png"
             alt=""
             width={32}
             height={32}
