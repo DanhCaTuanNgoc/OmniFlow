@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
-import { Zap } from "lucide-react";
 
 export default function LandingFooter() {
   return (
@@ -39,7 +39,7 @@ export default function LandingFooter() {
           <div className="footer-brand-col">
             <div className="footer-logo-row">
               <div className="footer-logo-circle">
-                <Zap className="w-4 h-4 text-black fill-black" />
+                <Image src="/assets/logo/omniflow-fill.png" alt="" width={36} height={36} />
               </div>
               <span className="footer-brand-name">OmniFlow</span>
             </div>

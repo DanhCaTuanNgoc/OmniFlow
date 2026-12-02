@@ -1,9 +1,10 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Network, Cpu, Library, Vault, FileText, PanelLeftClose, PanelLeftOpen, Zap } from 'lucide-react';
+import { Network, Cpu, Library, Vault, FileText, PanelLeftClose, PanelLeftOpen } from 'lucide-react';
 
 const items = [
   { label: 'Pipeline Studio', href: '/workspace/studio', icon: Network },
@@ -35,9 +36,13 @@ export function Sidebar() {
           title="Back to Landing Page"
           className="flex items-center gap-2.5 rounded-md hover:opacity-90 transition-opacity"
         >
-          <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-[var(--ws-accent)] text-[#201735] shadow-sm">
-            <Zap size={17} aria-hidden="true" />
-          </span>
+          <Image
+            src="/assets/logo/omniflow-outline.png"
+            alt=""
+            width={32}
+            height={32}
+            className="size-8 shrink-0 rounded-lg shadow-sm"
+          />
           {!collapsed && (
             <span className="hidden text-sm font-bold tracking-tight text-white lg:block truncate">
               OmniFlow

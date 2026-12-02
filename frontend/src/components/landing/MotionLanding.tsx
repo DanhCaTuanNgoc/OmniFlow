@@ -1,8 +1,8 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
+import Image from "next/image";
 import Link from "next/link";
-import { Zap } from "lucide-react";
 import dynamic from "next/dynamic";
 import LazySection from "./LazySection";
 import "@/styles/motion-landing.css";
@@ -265,7 +265,13 @@ export default function MotionLanding() {
             className="motion-logo-btn group"
             aria-label="OmniFlow Home"
           >
-            <Zap className="motion-logo-icon" />
+            <Image
+              src="/assets/logo/omniflow-fill.png"
+              alt=""
+              width={48}
+              height={48}
+              className="motion-logo-icon"
+            />
           </Link>
 
           {/* Desktop Nav Pill (White) */}
