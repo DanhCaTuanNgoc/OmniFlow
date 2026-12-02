@@ -7,9 +7,6 @@ export const metadata: Metadata = {
   title: 'OmniFlow | Cross-Chain Automation',
   description:
     'Design and manage cross-chain automations with OmniFlow and Reactive Omni.',
-  icons: {
-    icon: '/favicon.ico',
-  },
 };
 
 export default function RootLayout({
